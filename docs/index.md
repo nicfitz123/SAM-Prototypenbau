@@ -39,6 +39,7 @@ Für jeden Jahrgang gibt es:
 - [4. Jahrgang](jahrgang-4.md)
 - [5. Jahrgang](jahrgang-5.md)
 - [Projektuebersicht](projekte.md)
+- [Projektpool - alternative Planung](projektpool.md)
 - [Downloads](downloads.md)
 
 ## Grundidee des Unterrichts

@@ -7,6 +7,8 @@ site_dir: site
 theme:
   name: material
   language: de
+  logo: assets/logo.webp
+  favicon: assets/logo.webp
   palette:
     primary: indigo
     accent: blue
@@ -17,6 +19,7 @@ theme:
 
 nav:
   - Startseite: index.md
+  - Konzept: konzept.md
   - Lehrplanbezug: lehrplanbezug.md
   - 1. Jahrgang: jahrgang-1.md
   - 2. Jahrgang: jahrgang-2.md
@@ -24,6 +27,11 @@ nav:
   - 4. Jahrgang: jahrgang-4.md
   - 5. Jahrgang: jahrgang-5.md
   - Projekte: projekte.md
+  - Projektpool:
+      - Uebersicht: projektpool.md
+      - 1. Jahrgang: projektpool-1-jahrgang.md
+      - 2. Jahrgang: projektpool-2-jahrgang.md
+      - Lehrplanbezug: projektpool-lehrplanbezug.md
   - Downloads: downloads.md
 
 markdown_extensions:
