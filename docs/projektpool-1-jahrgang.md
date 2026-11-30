@@ -4,8 +4,53 @@ title: Projektpool 1. Jahrgang
 
 # Projektpool 1. Jahrgang
 
-Alle Projekte dieses Jahrgangs aus der aktuellen Projektpool-Arbeitsdatei.
-Die Reihenfolge ist keine verbindliche Jahresplanung; sie dient der Auswahl und Kombination.
+## Leitidee
+
+Im 1. Jahrgang stehen Grundfertigkeiten, Werkzeuge, Werkstoffe, einfache Schaltungen und sichtbare Kleinprodukte im Mittelpunkt.
+Der Projektpool ersetzt keine Jahresplanung. Er bietet mehrere passende Produkte, aus denen je nach Lerngruppe, Materiallage und Zeit ausgewählt werden kann.
+
+## Empfohlene Projektstruktur
+
+Jedes ausgewaehlte Projekt sollte dieselben Bausteine enthalten:
+1. Auftrag und Zielprodukt
+2. Vorwissen und Theoriebezug
+3. Planung und Materialauswahl
+4. praktische Umsetzung
+5. Inbetriebnahme und Messung
+6. Fehlersuche oder Optimierung
+7. Kurzprotokoll und Reflexion
+
+## Projektuebersicht
+
+Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnung.
+
+| Projekt | Wochen | Titel | Leitfach | Produkt | Status | Auswahl |
+|---|---:|---|---|---|---|---|
+| M1 | 3 | Heißer Draht | Prototypenbau + Hardwareentwicklung | Heißer Draht - funktionsfaehiger Aufbau | Umgesetzt | Nein |
+| M2 | 5 | Halloween Escape Box | Prototypenbau + Hardwareentwicklung | Escape-Box mit elektronischer Verriegelung | In Arbeit | Nein |
+| N0 | 0.5714285714285714 | Steckbrett-Übung (LED bis Licht-Alarm) | Prototypenbau + Hardwareentwicklung | Steckbrett-Schaltung vom LED-Test bis zum Licht-Alarm | Einschub | Nein |
+| M9 | 3 | Briefbeschwerer / Fuß der Leuchte | Prototypenbau + Hardwareentwicklung | Briefbeschwerer / Fuß der Leuchte - funktionsfaehiger Aufbau | Lehrstoff | Ja |
+| M5 | 3 | Elektronischer Würfel (THT) | Prototypenbau + Hardwareentwicklung | Elektronischer Würfel (THT) - funktionsfaehiger Aufbau | Vorschlag | Ja |
+| M11 | 2 | Lauflicht | Prototypenbau + Hardwareentwicklung | Lauflicht - funktionsfaehiger Aufbau | Lehrstoff | Ja |
+| M10 | 3 | Arduino Shield | Prototypenbau + Hardwareentwicklung + Fachspezifische Softwaretechnik | Arduino Shield - funktionsfaehiger Aufbau | Lehrstoff | Ja |
+| M6 | 1 | Verkehrsampel mit Fußgängertaster | Prototypenbau + Hardwareentwicklung + Messtechnik + Fachspezifische Softwaretechnik | Verkehrsampel mit Fussgaengertaster | Vorschlag | Ja |
+| M4 | 1 | Reaktionsspiel | Prototypenbau + Hardwareentwicklung + Fachspezifische Softwaretechnik | einfaches elektronisches Reaktionsspiel | Vorschlag | Ja |
+| M8 | 6 | LED-Tischleuchte (Leitprojekt) | Prototypenbau + Hardwareentwicklung | funktionsfaehige LED-Tischleuchte | Vorschlag | Ja |
+| M3a | 2 | Mood Badge (einfache Version) | Prototypenbau + Hardwareentwicklung + Fachspezifische Softwaretechnik | tragbares Mood Badge mit LED-Anzeige | Vorschlag | Nein |
+| M27 | 3 | Taschenlampe | Prototypenbau + Hardwareentwicklung | Taschenlampe - funktionsfaehiger Aufbau | Lehrstoff | Ja |
+| M12 |  | Solarturm | Prototypenbau + Hardwareentwicklung + Messtechnik | Solarturm - funktionsfaehiger Aufbau | Unklar | Nein |
+| N1 | 5 | Lötrauchabsaugung | Prototypenbau + Hardwareentwicklung | Lötrauchabsaugung - funktionsfaehiger Aufbau | Neue Idee | Ja |
+| N2 | 1 | Messleitungen konfektionieren | Prototypenbau + Hardwareentwicklung + Messtechnik | Messleitungen konfektionieren - funktionsfaehiger Aufbau | Neue Idee | Ja |
+| N3 | 2 | Acryl-Kantenlicht-Schild (Pokale) | Prototypenbau + Hardwareentwicklung | Acryl-Kantenlicht-Schild (Pokale) - funktionsfaehiger Aufbau | Neue Idee | Ja |
+| N4 | 2 | Quiz-Buzzer-System | Prototypenbau + Hardwareentwicklung + Fachspezifische Softwaretechnik | Quiz-Buzzer-System - funktionsfaehiger Aufbau | Neue Idee | Ja |
+| N5 | 2 | Elektronischer Mărțișor (THT) | Prototypenbau + Hardwareentwicklung | Elektronischer Mărțișor (THT) - funktionsfaehiger Aufbau | Neue Idee | Ja |
+| N6 | 2 | Weihnachtsbaum-Platine | Prototypenbau + Hardwareentwicklung | Weihnachtsbaum-Platine - funktionsfaehiger Aufbau | Neue Idee | Nein |
+| N7 | 2 | E-Textil | Prototypenbau + Hardwareentwicklung | E-Textil - funktionsfaehiger Aufbau | Neue Idee | Ja |
+| N8 | 1 | Schmuck-Platinen | Prototypenbau + Hardwareentwicklung | Schmuck-Platinen - funktionsfaehiger Aufbau | Neue Idee | Ja |
+| N20 | 3 | Schiffe versenken | Prototypenbau + Hardwareentwicklung | Schiffe versenken - funktionsfaehiger Aufbau | Neue Idee | Ja |
+| W1 | 0 | Werkstatt-Grundbedarf (für beide Jahrgänge) | Prototypenbau | Werkstatt-Grundbedarf (für beide Jahrgänge) - funktionsfaehiger Aufbau | Grundbedarf | Ja |
+
+## Detaillierte Projektliste
 
 ### M1 Heißer Draht
 
@@ -490,3 +535,48 @@ Die Reihenfolge ist keine verbindliche Jahresplanung; sie dient der Auswahl und 
 **Hinweise:** Kein Projekt: Fräser, Lötspitzen, Schrauben, Kleber usw. für das ganze Schuljahr. Mengen in der Stückliste (Bezug Klasse)  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
 
+## Kompetenzmatrix
+
+| Projekt | Prototypenbau | Hardwareentwicklung | Messtechnik | Digitale Inhalte | Softwaretechnik |
+|---|---|---|---|---|---|
+| M1 | Heißer Draht - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Mechanik, Verbindungstechnik 1 | - | - | - |
+| M2 | Escape-Box mit elektronischer Verriegelung; Aufbau, Inbetriebnahme und Dokumentation | Sensoren, Taster, LEDs, Verriegelung, 3D-Druck und Lasercutter | - | - | - |
+| N0 | Steckbrett-Schaltung vom LED-Test bis zum Licht-Alarm; Aufbau, Inbetriebnahme und Dokumentation | LEDs, Widerstaende, Taster, Summer und Logik | - | - | - |
+| M9 | Briefbeschwerer / Fuß der Leuchte - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Mechanik | - | - | - |
+| M5 | Elektronischer Würfel (THT) - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Leiterplatte 1, Baugruppe 1 | - | - | - |
+| M11 | Lauflicht - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Leiterplatte 1, Baugruppe 1 | - | - | - |
+| M10 | Arduino Shield - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Verbindungstechnik 1, Baugruppe 1, Leiterplatte 1 | - | - | Verbindungstechnik 1, Baugruppe 1, Leiterplatte 1 |
+| M6 | Verkehrsampel mit Fussgaengertaster; Aufbau, Inbetriebnahme und Dokumentation | LEDs, Taster, Mikrocontroller und Gehaeuse | LEDs, Taster, Mikrocontroller und Gehaeuse | - | LEDs, Taster, Mikrocontroller und Gehaeuse |
+| M4 | einfaches elektronisches Reaktionsspiel; Aufbau, Inbetriebnahme und Dokumentation | Taster, LEDs, Mikrocontroller und Zeitmessung | - | - | Taster, LEDs, Mikrocontroller und Zeitmessung |
+| M8 | funktionsfaehige LED-Tischleuchte; Aufbau, Inbetriebnahme und Dokumentation | fachliche Grundlagen anwenden | - | - | - |
+| M3a | tragbares Mood Badge mit LED-Anzeige; Aufbau, Inbetriebnahme und Dokumentation | LED-Matrix, Taster oder Touchdisplay, Mikrocontroller und Gehaeuse | - | - | LED-Matrix, Taster oder Touchdisplay, Mikrocontroller und Gehaeuse |
+| M27 | Taschenlampe - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Mechanik, Kunststoff, Verbindungstechnik 1 | - | - | - |
+| M12 | Solarturm - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | fachliche Grundlagen anwenden | unklar | - | - |
+| N1 | Lötrauchabsaugung - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | fachliche Grundlagen anwenden | - | - | - |
+| N2 | Messleitungen konfektionieren - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Verbindungstechnik 1 | Verbindungstechnik 1 | - | - |
+| N3 | Acryl-Kantenlicht-Schild (Pokale) - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Kunststoff, Baugruppe 1 | - | - | - |
+| N4 | Quiz-Buzzer-System - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Verbindungstechnik 1, Baugruppe 1 | - | - | Verbindungstechnik 1, Baugruppe 1 |
+| N5 | Elektronischer Mărțișor (THT) - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Leiterplatte 1, Baugruppe 1 | - | - | - |
+| N6 | Weihnachtsbaum-Platine - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Leiterplatte 1, Baugruppe 1 | - | - | - |
+| N7 | E-Textil - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Verbindungstechnik 1 | - | - | - |
+| N8 | Schmuck-Platinen - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Leiterplatte 1 | - | - | - |
+| N20 | Schiffe versenken - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Kunststoff, Mechanik, Baugruppe 1 | - | - | - |
+| W1 | Werkstatt-Grundbedarf (für beide Jahrgänge) - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | fachliche Grundlagen anwenden | - | - | - |
+
+## Jahreslogik
+
+Die Projekte bilden die Jahresplanung ab, ersetzen sie aber nicht. Ein geeigneter Jahresblock besteht aus:
+- kurzer Einfuehrung und Theoriebezug
+- praktischer Fertigung oder Programmierung
+- Inbetriebnahme, Messung und Fehlersuche
+- Dokumentation, Reflexion und Materialpflege
+
+## Bewertungslogik
+
+Als gemeinsame Orientierung kann gelten:
+- 40 % Produktqualitaet
+- 20 % Arbeitsprozess und Selbststaendigkeit
+- 20 % Messung, Test und Fehlersuche
+- 20 % Dokumentation und Reflexion
+
+Die konkrete Auswahl von Pflicht-, Wahl- und Reserveprojekten wird ueber die Spalten `Status` und `Auswahl` in der Excel-Datei gesteuert.

@@ -4,8 +4,66 @@ title: Projektpool 2. Jahrgang
 
 # Projektpool 2. Jahrgang
 
-Alle Projekte dieses Jahrgangs aus der aktuellen Projektpool-Arbeitsdatei.
-Die Reihenfolge ist keine verbindliche Jahresplanung; sie dient der Auswahl und Kombination.
+## Leitidee
+
+Im 2. Jahrgang bleiben Hardwareentwicklung und praktische Baugruppenfertigung wichtige Bezugspunkte. Messtechnik, digitale Inhalte und Fachspezifische Softwaretechnik gewinnen deutlich an Bedeutung.
+Der Projektpool ersetzt keine verbindliche Jahresplanung. Er bietet Pflicht-, Wahl- und Reserveprojekte, die nach Voraussetzungen, Materiallage und Fachteamabstimmung kombiniert werden können.
+
+## Empfohlene Projektstruktur
+
+Jedes ausgewaehlte Projekt sollte dieselben Bausteine enthalten:
+1. Auftrag und Zielprodukt
+2. Vorwissen und Theoriebezug
+3. Planung und Materialauswahl
+4. praktische Umsetzung
+5. Inbetriebnahme und Messung
+6. Fehlersuche oder Optimierung
+7. Kurzprotokoll und Reflexion
+
+## Projektuebersicht
+
+Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnung.
+
+| Projekt | Wochen | Titel | Leitfach | Produkt | Status | Auswahl |
+|---|---:|---|---|---|---|---|
+| M7 | 4 | Solartracker | Prototypenbau + Hardwareentwicklung + Messtechnik | zweiachsiger Solartracker | Vorschlag | Nein |
+| F1 | 2 | Projektmanagement (Lastenheft, Terminplan) | Prototypenbau + Fachspezifische Softwaretechnik | Projektmappe mit Lastenheft, Pflichtenheft und Terminplan | Pflicht | Ja |
+| M28 | 1 | Astabiler Multivibrator (SMD) | Prototypenbau + Hardwareentwicklung | SMD-Schaltung mit messbarem Rechtecksignal | Pflicht | Ja |
+| N9 | 1 | SMD-Reparaturübung | Prototypenbau + Hardwareentwicklung | repariertes und geprueftes SMD-Board | Pflicht | Ja |
+| M13 | 5 | Falling Sticks | Prototypenbau + Hardwareentwicklung + Messtechnik | elektronisches Reaktionsspiel | Begonnen | Ja |
+| M30 | 5 | LED Cube 4×4×4 mit 74HC595 | Prototypenbau + Hardwareentwicklung + Digitale Systeme | LED Cube 4x4x4 mit Logik- und Anzeigeansteuerung | Pflicht | Ja |
+| M3 | 5 | Mood Badge mit Touchdisplay | Prototypenbau + Hardwareentwicklung + Fachspezifische Softwaretechnik | tragbares Mood Badge mit LED-Anzeige | Pflicht | Ja |
+| M14 | 5 | Smart Greenhouse | Prototypenbau + Hardwareentwicklung + Messtechnik | Gewaechshaus mit Umweltmessung | Pflicht | Ja |
+| M20 | 3 | Netzwerk-Monitor auf Raspberry Pi | Prototypenbau + Messtechnik + Fachspezifische Softwaretechnik | Raspberry-Pi-Netzwerkmonitor | Pflicht | Ja |
+| M16 | 4 | Sprungplatte mit Kraftmessung (inkl. M34) | Prototypenbau + Hardwareentwicklung + Messtechnik | Sprungplatte mit Kraftmessung (inkl. M34) - funktionsfaehiger Aufbau | Wahl | Ja |
+| M15 | 4 | RFID-Zeiterfassung oder -Zugang (inkl. M25) | Prototypenbau + Hardwareentwicklung + Fachspezifische Softwaretechnik | RFID-Zeiterfassung oder Zugangssystem | Wahl | Ja |
+| M21 | 4 | Automatisches Parksystem | Prototypenbau + Hardwareentwicklung + Messtechnik | automatisches Parksystem mit Anzeige | Wahl | Nein |
+| M24 | 4 | Motorisierte Kameraplattform | Prototypenbau + Hardwareentwicklung + Messtechnik | motorisierte Kameraplattform | Wahl | Ja |
+| M22 | 3 | Intelligenter Briefkasten | Prototypenbau + Hardwareentwicklung + Fachspezifische Softwaretechnik | intelligenter Briefkasten mit Zustandsmeldung | Wahl | Ja |
+| M17 | 5 | Trefferanalyse oder Airhockey | Prototypenbau + Hardwareentwicklung + Messtechnik | Trefferanalyse fuer ein Spiel oder elektronischer Airhockey-Tisch | Wahl | Ja |
+| M29 | 3 | LED-Lichtorgel | Prototypenbau + Hardwareentwicklung | LED-Lichtorgel mit drei Frequenzbaendern | Wahl | Nein |
+| M26 | 3 | Energie-Monitoring | Prototypenbau + Hardwareentwicklung + Messtechnik | Kleinspannungs-Energiemonitor | Wahl | Ja |
+| M33 | 1 | RC-Messaufbauten | Prototypenbau + Hardwareentwicklung + Messtechnik | RC-Messaufbau mit dokumentierten Signalverlaeufen | Wahl | Ja |
+| M35 | 1 | Widerstandsmessbrücke | Prototypenbau + Hardwareentwicklung + Messtechnik | Widerstandsmessbrücke - funktionsfaehiger Aufbau | Wahl | Nein |
+| M36 | 2 | LCR-Messgerät als Bausatz | Prototypenbau + Hardwareentwicklung + Messtechnik | LCR-Messgerät als Bausatz - funktionsfaehiger Aufbau | Wahl | Nein |
+| M32 | 3 | Second Shield | Prototypenbau + Hardwareentwicklung + Fachspezifische Softwaretechnik | eigenes Arduino-Shield | Wahl | Ja |
+| M31 | 2 | Würfel mit Logik-ICs (inkl. M5) | Prototypenbau + Hardwareentwicklung + Digitale Systeme | Würfel mit Logik-ICs (inkl. M5) - funktionsfaehiger Aufbau | Wahl | Nein |
+| F2 | 5 | Wasserrakete mit Höhenmessung | Prototypenbau + Hardwareentwicklung + Messtechnik | Wasserrakete mit Hoehenmessung | Wahl | Ja |
+| F3 | 4 | Pick & Place | Prototypenbau + Hardwareentwicklung | Pick-and-Place-Station | Planung Fitz | Nein |
+| F4 | 3 | Vergleichs-Datenbank | Prototypenbau + Fachspezifische Softwaretechnik | Vergleichs-Datenbank fuer Messwerte und Scores | Planung Fitz | Nein |
+| F5 | 2 | Abschlussprojekt | Prototypenbau | eigenes funktionsfaehiges Gesamtprojekt | Planung Fitz | Nein |
+| N10 | 2 | Logiktester als SMD-Stift | Prototypenbau + Hardwareentwicklung + Digitale Systeme | Logiktester als SMD-Stift - funktionsfaehiger Aufbau | Neue Idee | Ja |
+| N11 | 3 | Alte Laptops aufbereiten | Prototypenbau + Hardwareentwicklung + Fachspezifische Softwaretechnik | Alte Laptops aufbereiten - funktionsfaehiger Aufbau | Neue Idee | Nein |
+| N12 | 3 | Retro-Spielkonsole auf Raspberry Pi | Prototypenbau + Fachspezifische Softwaretechnik | Retro-Spielkonsole auf Raspberry Pi - funktionsfaehiger Aufbau | Neue Idee | Nein |
+| N13 | 4 | CO₂-Ampel für die Klassenzimmer (Luftqualität inkl. Temp, Hum…) | Prototypenbau + Hardwareentwicklung + Messtechnik | CO₂-Ampel für die Klassenzimmer (Luftqualität inkl. Temp, Hum…) - funktionsfaehiger Aufbau | Wahl | Ja |
+| N14 | 2 | USB-Leistungsmessgerät | Prototypenbau + Hardwareentwicklung + Messtechnik | USB-Leistungsmessgerät - funktionsfaehiger Aufbau | Neue Idee | Nein |
+| N15 | 2 | Bauteiltester als Bausatz | Prototypenbau + Hardwareentwicklung + Messtechnik | LCR- oder Bauteiltester als Bausatz | Neue Idee | Nein |
+| N16 | 3 | Binäruhr mit 74HC595 | Prototypenbau + Hardwareentwicklung + Digitale Systeme | digitale Anzeige mit Logik-ICs | Neue Idee | Nein |
+| N17 | 4 | Bienenstockwaage | Prototypenbau + Hardwareentwicklung + Messtechnik | Bienenstockwaage - funktionsfaehiger Aufbau | Wahl | Ja |
+| N18 | 2 | Mărțișor als SMD-Version | Prototypenbau + Hardwareentwicklung | Mărțișor als SMD-Version - funktionsfaehiger Aufbau | Neue Idee | Nein |
+| N19 | 2 | SMD-Reparatur-Café | Prototypenbau + Hardwareentwicklung | repariertes und geprueftes SMD-Board | Neue Idee | Nein |
+
+## Detaillierte Projektliste
 
 ### M7 Solartracker
 
@@ -762,3 +820,61 @@ Die Reihenfolge ist keine verbindliche Jahresplanung; sie dient der Auswahl und 
 **Hinweise:** Defekte Geräte aus Schule und Familien. Nur Kleinspannung  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
 
+## Kompetenzmatrix
+
+| Projekt | Prototypenbau | Hardwareentwicklung | Messtechnik | Digitale Inhalte | Softwaretechnik |
+|---|---|---|---|---|---|
+| M7 | zweiachsiger Solartracker; Aufbau, Inbetriebnahme und Dokumentation | Lichtsensoren, Servos, Mikrocontroller und 3D-Druck | Lichtsensoren, Servos, Mikrocontroller und 3D-Druck | - | - |
+| F1 | Projektmappe mit Lastenheft, Pflichtenheft und Terminplan; Aufbau, Inbetriebnahme und Dokumentation | fachliche Grundlagen anwenden | - | - | Lastenheft, Pflichtenheft, Arbeitspakete, Terminplan, Dokumentation |
+| M28 | SMD-Schaltung mit messbarem Rechtecksignal; Aufbau, Inbetriebnahme und Dokumentation | SMD, Kapazitaeten, Transistoren, Taktung und Oszilloskop | - | - | - |
+| N9 | repariertes und geprueftes SMD-Board; Aufbau, Inbetriebnahme und Dokumentation | Heissluft, Loetkolben, Lupe/Mikroskop und Funktionspruefung | - | - | - |
+| M13 | elektronisches Reaktionsspiel; Aufbau, Inbetriebnahme und Dokumentation | Servo oder Elektromagnet, Sensor, Mikrocontroller, Display und Logic Analyzer | Servo oder Elektromagnet, Sensor, Mikrocontroller, Display und Logic Analyzer | - | - |
+| M30 | LED Cube 4x4x4 mit Logik- und Anzeigeansteuerung; Aufbau, Inbetriebnahme und Dokumentation | 74HC595, LED-Matrix, Transistoren, Logic Analyzer, Oszilloskop und SMD | - | 74HC595, LED-Matrix, Transistoren, Logic Analyzer, Oszilloskop und SMD | - |
+| M3 | tragbares Mood Badge mit LED-Anzeige; Aufbau, Inbetriebnahme und Dokumentation | LED-Matrix, Taster oder Touchdisplay, Mikrocontroller und Gehaeuse | - | - | LED-Matrix, Taster oder Touchdisplay, Mikrocontroller und Gehaeuse |
+| M14 | Gewaechshaus mit Umweltmessung; Aufbau, Inbetriebnahme und Dokumentation | Sensoren, Pegelwandler, Mikrocontroller, Display, Bewaesserung oder Luefter | Sensoren, Pegelwandler, Mikrocontroller, Display, Bewaesserung oder Luefter | - | - |
+| M20 | Raspberry-Pi-Netzwerkmonitor; Aufbau, Inbetriebnahme und Dokumentation | fachliche Grundlagen anwenden | Raspberry Pi, Linux, Netzwerk, einfache Webseite und Anzeige | - | Raspberry Pi, Linux, Netzwerk, einfache Webseite und Anzeige |
+| M16 | Sprungplatte mit Kraftmessung (inkl. M34) - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Baugruppe 2 | Baugruppe 2 | - | - |
+| M15 | RFID-Zeiterfassung oder Zugangssystem; Aufbau, Inbetriebnahme und Dokumentation | RFID, Mikrocontroller, Speicher, Anzeige und Gehaeuse | - | - | RFID, Mikrocontroller, Speicher, Anzeige und Gehaeuse |
+| M21 | automatisches Parksystem mit Anzeige; Aufbau, Inbetriebnahme und Dokumentation | Abstandssensoren, LEDs, Mikrocontroller und Mechanik | Abstandssensoren, LEDs, Mikrocontroller und Mechanik | - | - |
+| M24 | motorisierte Kameraplattform; Aufbau, Inbetriebnahme und Dokumentation | Servos oder Motoren, Mechanik, Mikrocontroller und WLAN | Servos oder Motoren, Mechanik, Mikrocontroller und WLAN | - | - |
+| M22 | intelligenter Briefkasten mit Zustandsmeldung; Aufbau, Inbetriebnahme und Dokumentation | Endschalter oder Abstandssensor, Mikrocontroller, WLAN und Webseite | - | - | Endschalter oder Abstandssensor, Mikrocontroller, WLAN und Webseite |
+| M17 | Trefferanalyse fuer ein Spiel oder elektronischer Airhockey-Tisch; Aufbau, Inbetriebnahme und Dokumentation | Treffersensoren, Mikrocontroller, Anzeige, Geblaese und Mechanik | Treffersensoren, Mikrocontroller, Anzeige, Geblaese und Mechanik | - | - |
+| M29 | LED-Lichtorgel mit drei Frequenzbaendern; Aufbau, Inbetriebnahme und Dokumentation | Filter, OPV, LEDs, Oszilloskop und Platine | - | - | - |
+| M26 | Kleinspannungs-Energiemonitor; Aufbau, Inbetriebnahme und Dokumentation | Strom- und Spannungssensoren, Kleinspannung, Anzeige und Auswertung | Strom- und Spannungssensoren, Kleinspannung, Anzeige und Auswertung | - | - |
+| M33 | RC-Messaufbau mit dokumentierten Signalverlaeufen; Aufbau, Inbetriebnahme und Dokumentation | RC-Glied, Labornetzteil, Oszilloskop und Steckbrett | RC-Glied, Labornetzteil, Oszilloskop und Steckbrett | - | - |
+| M35 | Widerstandsmessbrücke - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Baugruppe 2 | Baugruppe 2 | - | - |
+| M36 | LCR-Messgerät als Bausatz - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Baugruppe 2, Leiterplatte 2 | Baugruppe 2, Leiterplatte 2 | - | - |
+| M32 | eigenes Arduino-Shield; Aufbau, Inbetriebnahme und Dokumentation | KiCad, Arduino Uno, Sensoren, Stiftleisten und Firmware | - | - | KiCad, Arduino Uno, Sensoren, Stiftleisten und Firmware |
+| M31 | Würfel mit Logik-ICs (inkl. M5) - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Digitaltechnik 1, SMD-Technik | - | Digitaltechnik 1, SMD-Technik | - |
+| F2 | Wasserrakete mit Hoehenmessung; Aufbau, Inbetriebnahme und Dokumentation | Barometer oder Winkelmessung, Sensorik, Raketenmechanik und Datenauswertung | Barometer oder Winkelmessung, Sensorik, Raketenmechanik und Datenauswertung | - | - |
+| F3 | Pick-and-Place-Station; Aufbau, Inbetriebnahme und Dokumentation | Greifer, Endschalter, Motoren, Mikrocontroller oder SPS und Mechanik | - | - | - |
+| F4 | Vergleichs-Datenbank fuer Messwerte und Scores; Aufbau, Inbetriebnahme und Dokumentation | fachliche Grundlagen anwenden | - | - | Datenstrukturen, Dateiverwaltung, Raspberry Pi und einfache Abfragen |
+| F5 | eigenes funktionsfaehiges Gesamtprojekt; Aufbau, Inbetriebnahme und Dokumentation | fachliche Grundlagen anwenden | - | - | - |
+| N10 | Logiktester als SMD-Stift - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Digitaltechnik 1, SMD-Technik, Leiterplatte 2 | - | Digitaltechnik 1, SMD-Technik, Leiterplatte 2 | - |
+| N11 | Alte Laptops aufbereiten - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Computertechnik 1, Baugruppe 2 (Reparatur) | - | - | Computertechnik 1, Baugruppe 2 (Reparatur) |
+| N12 | Retro-Spielkonsole auf Raspberry Pi - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Computertechnik 1, Verbindungstechnik 2 | - | - | Computertechnik 1, Verbindungstechnik 2 |
+| N13 | CO₂-Ampel für die Klassenzimmer (Luftqualität inkl. Temp, Hum…) - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Baugruppe 2, Verbindungstechnik 2, Leiterplatte 2 | Baugruppe 2, Verbindungstechnik 2, Leiterplatte 2 | - | - |
+| N14 | USB-Leistungsmessgerät - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | SMD-Technik, Leiterplatte 2 | SMD-Technik, Leiterplatte 2 | - | - |
+| N15 | LCR- oder Bauteiltester als Bausatz; Aufbau, Inbetriebnahme und Dokumentation | SMD/THT, Messschaltung, Display und Gehaeuse | SMD/THT, Messschaltung, Display und Gehaeuse | - | - |
+| N16 | digitale Anzeige mit Logik-ICs; Aufbau, Inbetriebnahme und Dokumentation | 74HC-Logik, Zaehler, 74HC595, LEDs und Logic Analyzer | - | 74HC-Logik, Zaehler, 74HC595, LEDs und Logic Analyzer | - |
+| N17 | Bienenstockwaage - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | Baugruppe 2, Verbindungstechnik 2 | Baugruppe 2, Verbindungstechnik 2 | - | - |
+| N18 | Mărțișor als SMD-Version - funktionsfaehiger Aufbau; Aufbau, Inbetriebnahme und Dokumentation | SMD-Technik, Leiterplatte 2 | - | - | - |
+| N19 | repariertes und geprueftes SMD-Board; Aufbau, Inbetriebnahme und Dokumentation | Heissluft, Loetkolben, Lupe/Mikroskop und Funktionspruefung | - | - | - |
+
+## Jahreslogik
+
+Die Projekte bilden die Jahresplanung ab, ersetzen sie aber nicht. Ein geeigneter Jahresblock besteht aus:
+- kurzer Einfuehrung und Theoriebezug
+- praktischer Fertigung oder Programmierung
+- Inbetriebnahme, Messung und Fehlersuche
+- Dokumentation, Reflexion und Materialpflege
+
+## Bewertungslogik
+
+Als gemeinsame Orientierung kann gelten:
+- 40 % Produktqualitaet
+- 20 % Arbeitsprozess und Selbststaendigkeit
+- 20 % Messung, Test und Fehlersuche
+- 20 % Dokumentation und Reflexion
+
+Die konkrete Auswahl von Pflicht-, Wahl- und Reserveprojekten wird ueber die Spalten `Status` und `Auswahl` in der Excel-Datei gesteuert.

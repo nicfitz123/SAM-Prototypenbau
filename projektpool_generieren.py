@@ -106,6 +106,100 @@ def project_block(project: dict[str, str]) -> str:
     return "\n".join(lines) + "\n"
 
 
+def lead_subject(project: dict[str, str]) -> str:
+    theory = project.get("Theoriebezug", "")
+    area = project.get("Lehrplanbereich", "")
+    subjects = []
+    if "HWE" in theory or "Baugruppe" in area or "Leiterplatte" in area or "SMD" in area:
+        subjects.append("Hardwareentwicklung")
+    if "MTR" in theory or any(word in project.get("Projekt", "").lower() for word in ("mess", "monitor", "waage", "ampel")):
+        subjects.append("Messtechnik")
+    if "FST" in theory or any(word in project.get("Projekt", "").lower() for word in ("raspberry", "datenbank", "rfid", "netzwerk")):
+        subjects.append("Fachspezifische Softwaretechnik")
+    if "Digital" in area or "Logik" in project.get("Projekt", ""):
+        subjects.append("Digitale Systeme")
+    return "Prototypenbau" if not subjects else "Prototypenbau + " + " + ".join(dict.fromkeys(subjects))
+
+
+def competence_row(project: dict[str, str]) -> str:
+    name = project.get("Projekt", "")
+    product = project.get("Zielprodukt", "")
+    technical = project.get("Technische Inhalte", "")
+    theory = project.get("Theoriebezug", "")
+    area = project.get("Lehrplanbereich", "")
+    prototype = f"{product}; Aufbau, Inbetriebnahme und Dokumentation"
+    hardware = technical if any(word in area for word in ("Baugruppe", "Leiterplatte", "Mechanik", "Kunststoff", "SMD", "Verbindung")) else "fachliche Grundlagen anwenden"
+    measurement = technical if "MTR" in theory or any(word in name.lower() for word in ("mess", "monitor", "waage", "ampel")) else "-"
+    software = technical if "FST" in theory or any(word in name.lower() for word in ("raspberry", "datenbank", "rfid", "netzwerk")) else "-"
+    digital = technical if "Digital" in area or "Logik" in name else "-"
+    return f"| {md(project.get('ID', ''))} | {md(prototype)} | {md(hardware)} | {md(measurement)} | {md(digital)} | {md(software)} |"
+
+
+def year_intro(year: str) -> list[str]:
+    if year == "1":
+        return [
+            "Im 1. Jahrgang stehen Grundfertigkeiten, Werkzeuge, Werkstoffe, einfache Schaltungen und sichtbare Kleinprodukte im Mittelpunkt.",
+            "Der Projektpool ersetzt keine Jahresplanung. Er bietet mehrere passende Produkte, aus denen je nach Lerngruppe, Materiallage und Zeit ausgewählt werden kann.",
+        ]
+    return [
+        "Im 2. Jahrgang bleiben Hardwareentwicklung und praktische Baugruppenfertigung wichtige Bezugspunkte. Messtechnik, digitale Inhalte und Fachspezifische Softwaretechnik gewinnen deutlich an Bedeutung.",
+        "Der Projektpool ersetzt keine verbindliche Jahresplanung. Er bietet Pflicht-, Wahl- und Reserveprojekte, die nach Voraussetzungen, Materiallage und Fachteamabstimmung kombiniert werden können.",
+    ]
+
+
+def year_page(year: str, projects: list[dict[str, str]]) -> str:
+    lines = [
+        "---", f"title: Projektpool {year}. Jahrgang", "---", "",
+        f"# Projektpool {year}. Jahrgang", "",
+        "## Leitidee", "",
+        *year_intro(year), "",
+        "## Empfohlene Projektstruktur", "",
+        "Jedes ausgewaehlte Projekt sollte dieselben Bausteine enthalten:",
+        "1. Auftrag und Zielprodukt",
+        "2. Vorwissen und Theoriebezug",
+        "3. Planung und Materialauswahl",
+        "4. praktische Umsetzung",
+        "5. Inbetriebnahme und Messung",
+        "6. Fehlersuche oder Optimierung",
+        "7. Kurzprotokoll und Reflexion", "",
+        "## Projektuebersicht", "",
+        "Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnung.", "",
+        "| Projekt | Wochen | Titel | Leitfach | Produkt | Status | Auswahl |",
+        "|---|---:|---|---|---|---|---|",
+    ]
+    for project in projects:
+        lines.append(
+            f"| {md(project.get('ID',''))} | {md(project.get('Dauer (Wochen)',''))} | "
+            f"{md(project.get('Projekt',''))} | {md(lead_subject(project))} | "
+            f"{md(project.get('Zielprodukt',''))} | {md(project.get('Status',''))} | {md(project.get('Auswahl',''))} |"
+        )
+    lines.extend(["", "## Detaillierte Projektliste", ""])
+    for project in projects:
+        lines.append(project_block(project))
+    lines.extend([
+        "## Kompetenzmatrix", "",
+        "| Projekt | Prototypenbau | Hardwareentwicklung | Messtechnik | Digitale Inhalte | Softwaretechnik |",
+        "|---|---|---|---|---|---|",
+    ])
+    lines.extend(competence_row(project) for project in projects)
+    lines.extend([
+        "", "## Jahreslogik", "",
+        "Die Projekte bilden die Jahresplanung ab, ersetzen sie aber nicht. Ein geeigneter Jahresblock besteht aus:",
+        "- kurzer Einfuehrung und Theoriebezug",
+        "- praktischer Fertigung oder Programmierung",
+        "- Inbetriebnahme, Messung und Fehlersuche",
+        "- Dokumentation, Reflexion und Materialpflege", "",
+        "## Bewertungslogik", "",
+        "Als gemeinsame Orientierung kann gelten:",
+        "- 40 % Produktqualitaet",
+        "- 20 % Arbeitsprozess und Selbststaendigkeit",
+        "- 20 % Messung, Test und Fehlersuche",
+        "- 20 % Dokumentation und Reflexion", "",
+        "Die konkrete Auswahl von Pflicht-, Wahl- und Reserveprojekten wird ueber die Spalten `Status` und `Auswahl` in der Excel-Datei gesteuert.",
+    ])
+    return "\n".join(lines) + "\n"
+
+
 def write_pages(sheets: dict[str, list[dict[str, str]]], output: Path) -> None:
     output.mkdir(parents=True, exist_ok=True)
     year1 = sheets.get("1. Jahrgang", [])
@@ -140,15 +234,7 @@ def write_pages(sheets: dict[str, list[dict[str, str]]], output: Path) -> None:
     (output / "projektpool.md").write_text("\n".join(overview) + "\n", encoding="utf-8")
 
     for year, projects in (("1", year1), ("2", year2)):
-        lines = [
-            "---", f"title: Projektpool {year}. Jahrgang", "---", "",
-            f"# Projektpool {year}. Jahrgang", "",
-            "Alle Projekte dieses Jahrgangs aus der aktuellen Projektpool-Arbeitsdatei.",
-            "Die Reihenfolge ist keine verbindliche Jahresplanung; sie dient der Auswahl und Kombination.", "",
-        ]
-        for project in projects:
-            lines.append(project_block(project))
-        (output / f"projektpool-{year}-jahrgang.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+        (output / f"projektpool-{year}-jahrgang.md").write_text(year_page(year, projects), encoding="utf-8")
 
     areas: dict[str, list[str]] = {}
     for project in all_projects:
