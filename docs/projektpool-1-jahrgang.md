@@ -26,6 +26,9 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 
 | Projekt | Wochen | Titel | Leitfach | Produkt | Status | Auswahl |
 |---|---:|---|---|---|---|---|
+
+[Blocklogik, Kernkompetenzen und Jahrespfade des 1. Jahrgangs](projektpool-1-jahrgang-pfade.md)
+
 | M1 | 3 | Heißer Draht | Prototypenbau + Hardwareentwicklung | Heißer Draht - funktionsfaehiger Aufbau | Umgesetzt | Nein |
 | M2 | 5 | Halloween Escape Box | Prototypenbau + Hardwareentwicklung | Escape-Box mit elektronischer Verriegelung | In Arbeit | Nein |
 | N0 | 0.5714285714285714 | Steckbrett-Übung (LED bis Licht-Alarm) | Prototypenbau + Hardwareentwicklung | Steckbrett-Schaltung vom LED-Test bis zum Licht-Alarm | Einschub | Nein |
@@ -69,6 +72,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Bereits durchgeführt, Teile nicht neu eingeplant  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -90,6 +95,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Weitere Raetsel, Zeitmessung, Sound oder RFID  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel-hoch  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Läuft gerade, Teile nicht neu eingeplant. Verriegelung einfach halten  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -111,6 +118,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Sensoralarm oder Zustandsanzeige  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** leicht  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Bereits geplant am 4.11. Teile sind wiederverwendbar außer Batterie  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -132,6 +141,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Am besten als schwerer Fuß der LED-Tischleuchte (M8)  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -153,6 +164,9 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Ja  
+**Fraesbedarf:** 2 UE  
+**Ressourcenhinweis:** Gemeinsame Platinenfraese; mehrere Platinen moeglich  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Gefräste Platine, Layout vorgegeben. Alternative: M11  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -174,6 +188,9 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Ja  
+**Fraesbedarf:** 1 UE  
+**Ressourcenhinweis:** Gemeinsame Platinenfraese; kurze Fertigungssession einplanen  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Alternative zum Würfel M5 oder Zusatzfunktion der Leuchte  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -195,6 +212,9 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Ja  
+**Fraesbedarf:** 2 UE  
+**Ressourcenhinweis:** Gemeinsame Platinenfraese; Shield-Fertigung terminieren  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Code vorgegeben. Basis für M6, M4, N4. Prüfen, ob das SAMmy-Kit das ersetzt  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -216,6 +236,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Buzzer, Countdown oder Fussgaengerampel  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Läuft auf dem Shield M10, nur Ampelgehäuse neu  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -237,6 +259,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Highscore oder mehrere Spielmodi  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Läuft auf dem Shield M10. Vorstufe zu Falling Sticks  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -258,6 +282,9 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Sensorik, Touchbedienung oder Lichtmodi  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** hoch  
+**Fraese erforderlich:** Ja  
+**Fraesbedarf:** 2 UE  
+**Ressourcenhinweis:** Gemeinsame Platinenfraese; Leitprojekt mit Fertigungsfenster  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Kunststoffgehäuse aus Acryl, Kabelsatz mit USB-Stecker, Dimmer mit NE555  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -279,6 +306,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Akku, Animationen oder eigene Frontplatte  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Für schnelle Schüler. LED-Matrix und Taster statt Touchdisplay  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -300,6 +329,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Fast gleich wie M8. Nur eines von beiden wählen  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -342,6 +373,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Wird danach in der Werkstatt benutzt. Auch als Leitprojekt neben M8 möglich  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -363,6 +396,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Schließt die Lücke Kabelkonfektionierung. Schüler verwenden sie danach selbst  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -384,6 +419,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Lücke Kunststofftechnik, z. B. Klassenschild  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -405,6 +442,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Läuft auf dem Shield M10. Für Schulveranstaltungen  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -426,6 +465,9 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Ja  
+**Fraesbedarf:** 1 UE  
+**Ressourcenhinweis:** Gemeinsame Platinenfraese; saisonalen Termin beachten  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Zum 1. März. Mit rotem und weißem LED-Licht  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -447,6 +489,9 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Ja  
+**Fraesbedarf:** 1 UE  
+**Ressourcenhinweis:** Gemeinsame Platinenfraese; kurze Fertigungssession einplanen  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Für Dezember. Blinker mit zwei Transistoren  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -468,6 +513,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Leuchtende Taschen, Armbänder oder Kappen  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -489,6 +536,9 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Ja  
+**Fraesbedarf:** 1 UE  
+**Ressourcenhinweis:** Gemeinsame Platinenfraese; kurze Fertigungssession einplanen  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Übung für Fräse und Layout, ohne Elektronik  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  
@@ -510,6 +560,8 @@ Die Dauer ist eine Empfehlung aus dem Projektpool und keine feste Jahreszuordnun
 **Moegliche Erweiterungen:** Gehause, 3D-Druck, Messwerterfassung oder Bedienung erweitern  
 **Leistungsnachweis:** Funktionspruefung, Kurzprotokoll und Projektdokumentation  
 **Schwierigkeitsgrad:** mittel  
+**Fraese erforderlich:** Nein  
+**Fraesbedarf:** 0 UE  
 **Materialkosten:** 0 MDL  
 **Hinweise:** Annahme: analoges Spiel; 2 Spielfelder, Schiffe und Steckmarker je Team. Elektronik optional.  
 **Sicherheit und Organisation:** Werkstattordnung, elektrische Sicherheit und gemeinsame Materialausgabe beachten.  

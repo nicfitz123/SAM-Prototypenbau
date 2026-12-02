@@ -1,4 +1,4 @@
-$path = 'Aktuell\Planung\neue Planung\Werkstatt_Projektpool_1_2_Jahrgang_Einkaufsliste.xlsx'
+$path = 'Aktuell\Planung\neue Planung\Werkstatt_Projektpool_1_2_Jahrgang.xlsx'
 
 $headers = @(
     'Zielprodukt',
